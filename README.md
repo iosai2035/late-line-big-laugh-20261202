@@ -1,12 +1,10 @@
 # Late Line, Big Laugh
 
-[![make.fun · u-adzinsyariif-late-line-big-laugh-5cda898d](https://make.fun/badge/u-adzinsyariif-late-line-big-laugh-5cda898d.svg)](https://make.fun/bounty/u-adzinsyariif-late-line-big-laugh-5cda898d?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-late-line-big-laugh-5cda898d)
-[![rank](https://make.fun/badge/u-adzinsyariif-late-line-big-laugh-5cda898d/iosai2035/late-line-big-laugh-20261202/rank.svg)](https://make.fun/bounty/u-adzinsyariif-late-line-big-laugh-5cda898d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-late-line-big-laugh-5cda898d)
-[![reward](https://make.fun/badge/u-adzinsyariif-late-line-big-laugh-5cda898d/iosai2035/late-line-big-laugh-20261202/reward.svg)](https://make.fun/bounty/u-adzinsyariif-late-line-big-laugh-5cda898d?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-late-line-big-laugh-5cda898d)
+[![make.fun](https://make.fun/badge/bounty/u-adzinsyariif-late-line-big-laugh-5cda898d)](https://make.fun/bounty/u-adzinsyariif-late-line-big-laugh-5cda898d)
 
 A small deterministic program for the make.fun bounty
-**"Late Line, Big Laugh"** (`u-adzinsyariif-late-line-big-laugh-5cda898d`)
-that writes the single funniest one-line excuse for being late to work to
+**"Late Line, Big Laugh"** (`u-adzinsyariif-late-line-big-laugh-5cda898d`):
+write the single funniest one-line excuse for being late to work to
 `/output/entry.txt`.
 
 ## The line
